@@ -3,7 +3,7 @@ from flask import (Flask, request, redirect, url_for, render_template_string,
                    session, g, flash, abort)
 
 app = Flask(__name__)
-app.secret_key = os.environ.get("SECRET_KEY") or secrets.token_hex(32)
+app.secret_key = os.environ.get("6969") or secrets.token_hex(32)
 ADMIN_PASSWORD = os.environ.get("shadow", "change-me-now")
 DB_PATH = os.environ.get("DB_PATH", "giveaway.db")
 
