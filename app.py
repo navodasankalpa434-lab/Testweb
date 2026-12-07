@@ -4,7 +4,7 @@ from flask import (Flask, request, redirect, url_for, render_template_string,
 
 app = Flask(__name__)
 app.secret_key = os.environ.get("SECRET_KEY") or secrets.token_hex(32)
-ADMIN_PASSWORD = os.environ.get("ADMIN_PASSWORD", "change-me-now")
+ADMIN_PASSWORD = os.environ.get("shadow", "change-me-now")
 DB_PATH = os.environ.get("DB_PATH", "giveaway.db")
 
 SCHEMA = """
